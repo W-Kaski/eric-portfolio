@@ -17,10 +17,9 @@ export const DogContainer = forwardRef(({ children }, ref) => (
     ref={ref}
     className="voxel-dog"
     m="auto"
-    mt={['-20px', '-60px', '-120px']}
-    mb={['-40px', '-140px', '-200px']}
     w={[280, 480, 640]}
-    h={[280, 480, 640]}
+    maxW="100%"
+    h={[220, 280, 320]}
     position="relative"
   >
     {children}
